@@ -1,0 +1,27 @@
+# Python virtual environment
+myenv/
+venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE configurations
+.theia/
+.vscode/
+.idea/
+
+# Local/system temporary files
+.DS_Store
+Thumbs.db
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
